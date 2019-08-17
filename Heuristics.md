@@ -68,3 +68,18 @@ Is a sudden, inexplicable advance towards the solution.
 ## Could you restate the problem?
 
 * Could you restate it still differently? These questions aim at suitable _variation of the problem_.
+
+## Decomposing and Recombining
+
+* Once you understand the problem as a while, its aim, its main point, you may go into detail. It is almost always best to start with the questions:
+  * What is the unknown?
+  * What are the data?
+  * What is the condition?
+* It is often necessary to go into further details if the problem is challenging.
+* After having decomposed the problem, we need to recombine the elements in some new manner. Especially recombining the elements into a new, more accessible problem which we could possibly use as an auxiliary problem.
+* There are unlimited possibilities of combination and this is one of the true skills of a good problem solver.
+* There are useful combinations to consider:
+  * Keep the unknown and change the rest (the data and the condition)
+  * Keep the data and change the rest (the unknown and the condition)
+  * Change both the unknown and the data
+* In advanced problems, the decisive idea often consists in carving out some more accessible but essential part from the problem.
