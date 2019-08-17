@@ -40,3 +40,31 @@ Is a sudden, inexplicable advance towards the solution.
 
 * A solution is more solid if we can obtain it through two different routes, particularly if our first solution is long and complicated.
 * We should be inclined to improve and refine our solutions. We should study our results to understand it better, in the hopes of shedding light on better solutions.
+
+## Can you use the result?
+
+* Having discovered the solution to a problem, we should see if there's something more behind it, we should not miss the possibilities opened up by the new result, we should try to use the procedure again. Can you use the result, or the method, for some other problem?
+
+## Carrying out
+
+* Check each step when carrying out your plan of the solution. Can you clearly see that the step is correct?
+* Check major step before minor details.
+
+## Condition
+
+* Is a principal part of a "problem to find." A condition may be redundant if it contains extra parts, or contradictory if its parts are mutually opposed and inconsistent.
+
+## Corollary
+
+* Is a theorem which we find easily in examining another.
+
+## Could you derive something useful from the data?
+
+* When we have an unsolved problem, you must _find the connection between the data and the unknown_. We may represent our unsolved problem as open space between the data and the unknown, as a gap across which we have to construct a bridge. We can start constructing our bridge from either side, from the unknown or from the data.
+* Look at the unknown! And try to think of a familiar problem having the same or a similar unknown. This suggests starting the work from the unknown.
+* Look at the data! Could you derive something useful from the data? This suggests starting the work from the data.
+* Working from the unknown is usually preferable, but the alternative, from the data, also has chances of success, and should be tried.
+
+## Could you restate the problem?
+
+* Could you restate it still differently? These questions aim at suitable _variation of the problem_.
