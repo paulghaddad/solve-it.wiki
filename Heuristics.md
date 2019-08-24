@@ -95,3 +95,47 @@ It is sound tendency to seek meaning and facts behind the words. Going back to d
 To solve a serious problem, will power is needed that can outlast years of toil and bitter disappointment.
 
 Teaching to solve problems is education of the will. Solving problems which are not too easy for him, the student learns to persevere through unsuccessful, to appreciate small advances, to wait for the essential idea, to concentrate with all his might when it appears. If the student had no opportunity in school to familiarize himself with the varying emotions of the struggle for the solution, his mathematical education failed in the most vital point.
+
+## Diagnosis
+
+Ask questions in this section that could point to why faults are occurring when solving problems.
+
+## Did you use all the data?
+
+We know much more about the problem after we solve it than we did at the beginning. As such, we must check it with the following questions:
+
+* Have we got what we need?
+* Is our conception adequate?
+* Did you use all the data?
+* Did you use the whole condition?
+
+## Do you know a related problem?
+
+When solving a problem, we always profilings from previously solved problems, using their result, or their method, or the experience we acquired solving them. In looking around for closely related problems, we look at the unknown, or we look for a formerly solved problem which is linked to our present problem by generalization, specialization or analogy.
+
+## Draw a figure
+
+## Examine your guess
+
+Guesses usually contain a fragment of the truth, but not the entire truth. It is important to always consider a guess, but to examine it critically so we aren't blind to other possibilities.
+
+## Figures
+
+* Drawing a figure is often a good way to solve a problem.
+* Assume what is required to be done is already done, or more generally, examine the hypothetical situation in which the condition of the problem is supposed to be fully satisfied.
+
+## Generalization
+
+This is passing from the consideration of one object to the consideration of a set containing that object, or passing from the consideration of a restructured set to that of a more comprehensive set containing the restricted one.
+
+## Have you seen it before?
+
+If any feature of a problem strikes us as possibly important, we try to recognize it. What is it? Is it familiar to you? Have you seen it before?
+
+## Here is a problem related to yours and solved before
+
+With a related problem, ask:
+* Could you use it?
+* Could you you its result?
+* Could you use its method?
+
