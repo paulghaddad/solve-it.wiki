@@ -83,3 +83,15 @@ Is a sudden, inexplicable advance towards the solution.
   * Keep the data and change the rest (the unknown and the condition)
   * Change both the unknown and the data
 * In advanced problems, the decisive idea often consists in carving out some more accessible but essential part from the problem.
+
+## Definition
+
+Definition of a term is a statement of its meaning in other terms which are supposed to be well known. By going back to the definition of a technical term, we get rid of the term but introduce new elements and new relations instead. The resulting change in our conception of the problem may be important.
+
+It is sound tendency to seek meaning and facts behind the words. Going back to definitions , the mathematician seeks to get hold of the actual relations of mathematical objects behind the technical terms, as the physicist seeks definite experiments behind his technical terms, and the common man with some common sense wants to get down to hard facts and not be fooled by mere words.
+
+## Determination, Hope, Success
+
+To solve a serious problem, will power is needed that can outlast years of toil and bitter disappointment.
+
+Teaching to solve problems is education of the will. Solving problems which are not too easy for him, the student learns to persevere through unsuccessful, to appreciate small advances, to wait for the essential idea, to concentrate with all his might when it appears. If the student had no opportunity in school to familiarize himself with the varying emotions of the struggle for the solution, his mathematical education failed in the most vital point.
